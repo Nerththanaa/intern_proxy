@@ -12,7 +12,7 @@ This project demonstrates a simple SOCKS5 proxy server built in Node.js, showing
 
 ## How to Run
 1. Clone the repository:
-git clone <YOUR_REPO_URL>
+git clone https://github.com/Nerththanaa/intern_proxy.git
 cd socks5-proxy
 
 2. Start the proxy (default port 1080):
@@ -40,7 +40,7 @@ Expected outcome:
 I learned how the SOCKS5 protocol works, including the handshake, authentication, and TCP tunneling, and gained experience with Node.js networking using the net module.
 
 **Debugging approach:**  
-I debugged the proxy step by step—first testing the handshake, then authentication, and finally traffic forwarding—while using console logs to confirm each stage.
+I debugged the proxy step by stepâ€”first testing the handshake, then authentication, and finally traffic forwardingâ€”while using console logs to confirm each stage.
 
 **Improvements if more time were available:**  
 I would implement support for UDP traffic, handle multiple simultaneous connections more efficiently, and add dynamic authentication using a file or database instead of hardcoded credentials.
